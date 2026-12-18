@@ -1,0 +1,25 @@
+@font-face {
+  font-family: Montserrat;
+  src: url('./Montserrat/Montserrat-VariableFont_wght.ttf');
+}
+
+@font-face {
+  font-family: Manrope;
+  src: url('./Manrope/Manrope-VariableFont_wght.ttf');
+}
+
+@font-face {
+  font-family: GravitasOne;
+  src: url('./Gravitas_One/GravitasOne-Regular.ttf');
+}
+
+@font-face {
+  font-family: Zilla;
+  src: url('./Zilla_Slab_Highlight/ZillaSlabHighlight-Bold.ttf');
+}
+
+
+@font-face {
+  font-family: DmSerifDisplay;
+  src: url('./DM_Serif_Display/DMSerifDisplay-Regular.ttf');
+}
